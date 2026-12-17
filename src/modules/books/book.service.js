@@ -54,4 +54,13 @@ export class BookService {
     }
 }
 
-// Service ke andar ke bussiness rules
+
+/**
+ ** Service ke andar ke bussiness rules:  
+ 
+ * Duplicate ISBN allowed nhi 
+ * Non-existing book update nhi hogi 
+ * Non-existing book delete nhi hogi 
+ * 
+ * is seperation se testing easier hoti hai 
+ */
